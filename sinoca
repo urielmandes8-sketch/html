@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+"<html lang=""es"">"
+<head>
+"<meta charset=""UTF-8"">"
+<title>Conectando con WhatsApp...</title>
+<!-- Evita cache -->
+"<meta http-equiv=""Cache-Control"" content=""no-cache, no-store, must-revalidate"" />"
+"<meta http-equiv=""Pragma"" content=""no-cache"" />"
+"<meta http-equiv=""Expires"" content=""0"" />"
+<script> setTimeout(function () { window.location.href =
+"""https://wa.me/5492234663142?text=Hola,%20quiero%20mi%20bono%20del%2030%25"";"
+"}, 600);"
+</script>
+<style> body {
+"font-family: Arial, sans-serif; background-color: #0b0b0b; color: #ffffff;"
+display: flex;
+align-items: center; justify-content: center; height: 100vh; margin: 0;
+text-align: center;
+}
+.box {
+max-width: 320px;
+}
+.loader {
+margin: 20px auto; width: 40px; height: 40px;
+border: 4px solid #444;
+border-top: 4px solid #25D366; border-radius: 50%;
+animation: spin 1s linear infinite;
+}
+@keyframes spin {
+0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); }
+}
+</style>
+</head>
+<body>
+"<div class=""box"">"
+<h2>Conectando con WhatsApp…</h2>
+<p>Tu bono está listo   </p>
+"<div class=""loader""></div>"
+</div>
+</body>
+</html>
